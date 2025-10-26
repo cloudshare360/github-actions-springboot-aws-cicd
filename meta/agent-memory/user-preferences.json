@@ -1,0 +1,33 @@
+{
+  "communication_style": {
+    "preferred_format": "structured-organized",
+    "detail_level": "comprehensive-but-concise",
+    "examples": "practical-working-code",
+    "explanations": "technical-with-context"
+  },
+  "learning_preferences": {
+    "approach": "systematic-step-by-step",
+    "complexity": "simple-to-advanced-progression", 
+    "focus": "practical-implementation",
+    "documentation": "extensive-but-organized"
+  },
+  "project_preferences": {
+    "iteration_strategy": "dev-first-then-scale",
+    "optimization_priority": "cost-and-efficiency",
+    "quality_level": "production-ready",
+    "maintenance": "long-term-sustainable"
+  },
+  "interaction_patterns": {
+    "requests_organization": true,
+    "values_documentation": true,
+    "prefers_options": true,
+    "cost_conscious": true,
+    "systematic_approach": true
+  },
+  "feedback_style": {
+    "appreciates_comprehensive_solutions": true,
+    "likes_clear_structure": true,
+    "values_optimization": true,
+    "prefers_practical_examples": true
+  }
+}

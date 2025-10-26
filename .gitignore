@@ -1,0 +1,52 @@
+# Logs
+*.log
+*.out
+
+# Build artifacts
+target/
+build/
+*.jar
+*.war
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+*.ipr
+*.iws
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+
+# AWS credentials
+.aws/
+
+# Docker
+.docker/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Node modules (if any JavaScript tools)
+node_modules/
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+
+# Test results
+TEST-*.xml
+surefire-reports/
+
+# Coverage reports
+jacoco.exec
+*.coverage
+
+# Spring Boot
+application-local.properties
