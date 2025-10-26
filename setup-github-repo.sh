@@ -5,7 +5,7 @@
 echo "🚀 Setting up GitHub repository connection..."
 
 # Replace YOUR_USERNAME with your actual GitHub username
-GITHUB_USERNAME="YOUR_USERNAME"
+GITHUB_USERNAME="cloudshare360"
 REPO_NAME="github-actions-springboot-aws-cicd"
 
 echo "📝 Repository: https://github.com/$GITHUB_USERNAME/$REPO_NAME"
